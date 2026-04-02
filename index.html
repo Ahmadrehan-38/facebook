@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==================== PAGE ROUTING (Hidden Radios) ==================== -->
+<input type="radio" name="page" id="page-login" class="page-radio" checked>
+<input type="radio" name="page" id="page-signup" class="page-radio">
+<input type="radio" name="page" id="page-forgot" class="page-radio">
+<input type="radio" name="page" id="page-dashboard" class="page-radio">
+
+
+<!-- ==================== 1. LOGIN PAGE ==================== -->
+<div class="page page-login">
+  <div class="login-wrapper">
+    <div class="login-page">
+      <div class="login-left">
+        <h1>facebook</h1>
+        <p>Facebook helps you connect and share with the people in your life.</p>
+      </div>
+      <div>
+        <div class="login-card">
+          <input type="text" placeholder="Email address or phone number">
+          <input type="password" placeholder="Password">
+          <label for="page-dashboard" class="login-btn nav-link">Log In</label>
+          <label for="page-forgot" class="forgot-link nav-link">Forgotten password?</label>
+          <hr class="divider">
+          <label for="page-signup" class="create-btn nav-link">Create new account</label>
+        </div>
+        <p class="login-footer"><a href="#">Create a Page</a> for a celebrity, brand or business.</p>
+      </div>
+    </div>
+    <div class="login-bottom-footer">
+      <div style="margin-bottom:8px;">
+        <a href="#">English (UK)</a>
+        <a href="#">اردو</a>
+        <a href="#">بلوچی</a>
+        <a href="#">العربية</a>
+        <a href="#">हिन्दी</a>
+      </div>
+      <div style="margin-bottom:8px;">
+        <a href="#">Sign Up</a> · <a href="#">Log In</a> · <a href="#">Messenger</a> · <a href="#">Facebook Lite</a> · <a href="#">Video</a> · <a href="#">Places</a> · <a href="#">Games</a> · <a href="#">Marketplace</a> · <a href="#">Meta Pay</a> · <a href="#">Meta Store</a> · <a href="#">Meta Quest</a>
+      </div>
+      <div>Meta © 2025</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ==================== 2. SIGN UP PAGE ==================== -->
+<div class="page page-signup">
+  <div class="signup-page">
+    <div class="signup-card">
+      <h2>Sign Up</h2>
+      <p class="subtitle">It's quick and easy.</p>
+      <hr class="divider" style="margin:0 0 16px;">
+
+      <div class="name-row">
+        <input type="text" placeholder="First name">
+        <input type="text" placeholder="Surname">
+      </div>
+      <input type="text" placeholder="Mobile number or email address">
+      <input type="password" placeholder="New password">
+
+      <label class="birthday-label">Date of birth</label>
+      <div class="birthday-row">
+        <select>
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+          <option>11</option><option>12</option><option>13</option><option>14</option><option>15</option>
+          <option>16</option><option>17</option><option>18</option><option>19</option><option selected>20</option>
+          <option>21</option><option>22</option><option>23</option><option>24</option><option>25</option>
+          <option>26</option><option>27</option><option>28</option><option>29</option><option>30</option><option>31</option>
+        </select>
+        <select>
+          <option>Jan</option><option>Feb</option><option>Mar</option><option>Apr</option>
+          <option>May</option><option selected>Jun</option><option>Jul</option><option>Aug</option>
+          <option>Sep</option><option>Oct</option><option>Nov</option><option>Dec</option>
+        </select>
+        <select>
+          <option>2025</option><option>2024</option><option>2023</option><option>2022</option>
+          <option>2021</option><option>2020</option><option>2019</option><option>2018</option>
+          <option>2017</option><option>2016</option><option>2015</option><option>2014</option>
+          <option>2013</option><option>2012</option><option>2011</option><option>2010</option>
+          <option>2009</option><option>2008</option><option>2007</option><option selected>2006</option>
+          <option>2005</option><option>2004</option><option>2003</option><option>2002</option>
+          <option>2001</option><option>2000</option><option>1999</option><option>1998</option>
+          <option>1997</option><option>1996</option><option>1995</option><option>1994</option>
+          <option>1993</option><option>1992</option><option>1991</option><option>1990</option>
+        </select>
+      </div>
+
+      <label class="gender-label">Gender</label>
+      <div class="gender-row">
+        <label class="gender-option"><input type="radio" name="gender"> Female</label>
+        <label class="gender-option"><input type="radio" name="gender"> Male</label>
+        <label class="gender-option"><input type="radio" name="gender"> Custom</label>
+      </div>
+
+      <p class="signup-text">
+        People who use our service may have uploaded your contact information to Facebook. <label>Learn more.</label><br><br>
+        By clicking Sign Up, you agree to our <label>Terms</label>, <label>Privacy Policy</label> and <label>Cookies Policy</label>.
+      </p>
+
+      <label for="page-dashboard" class="signup-submit nav-link">Sign Up</label>
+
+      <p class="have-account"><label for="page-login" class="nav-link">Already have an account?</label></p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ==================== 3. FORGOT PASSWORD PAGE ==================== -->
+<div class="page page-forgot">
+  <div class="forgot-page">
+    <div class="forgot-card">
+      <div class="icon-circle">🔍</div>
+      <h2>Find Your Account</h2>
+      <p>Please enter your email address or mobile number to search for your account.</p>
+      <input type="text" placeholder="Email address or mobile number">
+      <br>
+      <label for="page-dashboard" class="search-btn nav-link">Search</label>
+      <br>
+      <label for="page-login" class="cancel-link nav-link">Cancel</label>
+    </div>
+  </div>
+</div>
+
+
+<!-- ==================== 4. DASHBOARD PAGE ==================== -->
+<div class="page page-dashboard">
+  <div class="dashboard">
+
+    <!-- Navbar -->
+    <div class="navbar">
+      <div class="navbar-left">
+        <span class="fb-logo-white">facebook</span>
+        <div class="navbar-search">
+          <input type="text" placeholder="Search Facebook">
+        </div>
+      </div>
+      <div class="navbar-center">
+        <span class="nav-tab active" title="Home">🏠</span>
+        <span class="nav-tab" title="Watch">📺</span>
+        <span class="nav-tab" title="Marketplace">🛒</span>
+        <span class="nav-tab" title="Groups">👥</span>
+        <span class="nav-tab" title="Gaming">🎮</span>
+      </div>
+      <div class="navbar-right">
+        <span class="nav-icon-btn" title="Menu">☰</span>
+        <span class="nav-icon-btn" title="Messenger">💬<span class="badge">3</span></span>
+        <span class="nav-icon-btn" title="Notifications">🔔<span class="badge">5</span></span>
+        <div class="nav-profile">
+          <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="Profile">
+        </div>
+      </div>
+    </div>
+
+    <!-- Body -->
+    <div class="dashboard-body">
+
+      <!-- Left Sidebar -->
+      <div class="sidebar-left">
+        <a href="#">
+          <img src="https://picsum.photos/seed/myprofile/100/100.jpg" class="profile-img-sm" alt="">
+          Meer Ahmad Rehan
+        </a>
+        <a href="#"><span class="icon-circle-sm">👥</span> Friends</a>
+        <a href="#"><span class="icon-circle-sm">📅</span> Events</a>
+        <a href="#"><span class="icon-circle-sm">📺</span> Watch</a>
+        <a href="#"><span class="icon-circle-sm">📜</span> Memories</a>
+        <a href="#"><span class="icon-circle-sm">🔖</span> Saved</a>
+        <a href="#"><span class="icon-circle-sm">😊</span> Balochi Quotes</a>
+        <a href="#"><span class="icon-circle-sm">📰</span> News</a>
+        <div class="sidebar-divider"></div>
+        <a href="#" class="see-more">See more</a>
+        <div class="sidebar-divider"></div>
+        <p style="padding:4px 8px;font-size:13px;color:#65676b;font-weight:600;">Your shortcuts</p>
+        <a href="#"><span class="icon-circle-sm">🏕️</span> Baloch Culture</a>
+        <a href="#"><span class="icon-circle-sm">🎸</span> Balochi Music</a>
+        <a href="#"><span class="icon-circle-sm">📖</span> Balochi Literature</a>
+        <a href="#"><span class="icon-circle-sm">🏔️</span> Explore Balochistan</a>
+      </div>
+
+      <!-- Center Feed -->
+      <div class="feed">
+
+        <!-- Stories -->
+        <div class="stories-row">
+          <div class="story-card create-story">
+            <img src="https://picsum.photos/seed/mystory/200/300.jpg" alt="">
+            <span class="plus-icon">+</span>
+            <div class="create-text">Create story</div>
+          </div>
+          <div class="story-card">
+            <img src="https://picsum.photos/seed/s1baloch/200/300.jpg" alt="">
+            <img src="https://picsum.photos/seed/waderah/100/100.jpg" class="story-avatar" alt="">
+            <div class="story-overlay">Waderah Noor</div>
+          </div>
+          <div class="story-card">
+            <img src="https://picsum.photos/seed/s2baloch/200/300.jpg" alt="">
+            <img src="https://picsum.photos/seed/sardar1/100/100.jpg" class="story-avatar" alt="">
+            <div class="story-overlay">Sardar Bashir</div>
+          </div>
+          <div class="story-card">
+            <img src="https://picsum.photos/seed/s3baloch/200/300.jpg" alt="">
+            <img src="https://picsum.photos/seed/mirhazar/100/100.jpg" class="story-avatar" alt="">
+            <div class="story-overlay">Mir Hazar Khan</div>
+          </div>
+          <div class="story-card">
+            <img src="https://picsum.photos/seed/s4baloch/200/300.jpg" alt="">
+            <img src="https://picsum.photos/seed/ghulam1/100/100.jpg" class="story-avatar" alt="">
+            <div class="story-overlay">Ghulam Mustafa</div>
+          </div>
+          <div class="story-card">
+            <img src="https://picsum.photos/seed/s5baloch/200/300.jpg" alt="">
+            <img src="https://picsum.photos/seed/khanm/100/100.jpg" class="story-avatar" alt="">
+            <div class="story-overlay">Khan Muhammad</div>
+          </div>
+        </div>
+
+        <!-- Create Post -->
+        <div class="create-post-card">
+          <div class="create-post-top">
+            <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+            <input type="text" placeholder="What's on your mind, Ghaus Bakhsh?">
+          </div>
+          <div class="create-post-bottom">
+            <span class="create-post-action">📹 Live video</span>
+            <span class="create-post-action">🖼️ Photo/video</span>
+            <span class="create-post-action">😊 Feeling/activity</span>
+          </div>
+        </div>
+
+        <!-- ===== POST 1 ===== -->
+        <input type="checkbox" id="like1" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/waderah/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Waderah Noor Muhammad</div>
+                <div class="post-meta">2 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Balochistan ki zameen sab se khoobsurat hai! 🏔️ Share your favorite Balochistan landscape photos in comments! #Balochistan #Nature</div>
+          <img src="https://picsum.photos/seed/balochland/700/450.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-love">❤️</span>
+              </span>
+              247
+            </div>
+            <div>42 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like1" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/sardar1/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Sardar Bashir Ahmed</div>
+                Mashallah! Bohut khoobsurat hai 💚
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 2 ===== -->
+        <input type="checkbox" id="like2" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/sardar1/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Sardar Bashir Ahmed Bugti</div>
+                <div class="post-meta">4 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">"Balochi zuban amanat hai, isay mehfooz rakhna hamara farz hai." — Every Baloch should be proud of their mother tongue. Happy International Mother Language Day! 📖💚</div>
+          <img src="https://picsum.photos/seed/balochilang/700/400.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-love">❤️</span>
+                <span class="reaction-icon reaction-wow">😮</span>
+              </span>
+              1.2K
+            </div>
+            <div>89 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like2" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/mirhazar/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Mir Hazar Khan Marri</div>
+                Bilkul sahi kaha! Balochi zuban ki bahaana zaroori hai 🙏
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/ghulam1/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Ghulam Mustafa Baloch</div>
+                Proud to be Baloch! 💚💚
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 3 ===== -->
+        <input type="checkbox" id="like3" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/mirhazar/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Mir Hazar Khan Marri</div>
+                <div class="post-meta">5 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Today I attended a beautiful Balochi cultural event in Turbat. The traditional music and dances were incredible! Here are some moments captured 🎸🎵</div>
+          <img src="https://picsum.photos/seed/balochiculture/700/500.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-love">❤️</span>
+                <span class="reaction-icon reaction-like">👍</span>
+              </span>
+              534
+            </div>
+            <div>67 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like3" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 4 ===== -->
+        <input type="checkbox" id="like4" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/ghulam1/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Ghulam Mustafa Baloch</div>
+                <div class="post-meta">6 hours ago <span class="dot">·</span> 🙏 Feeling blessed</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Alhamdulillah for everything. Life is beautiful when you have a loving family and peaceful surroundings. 🤲💚</div>
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-love">❤️</span>
+              </span>
+              312
+            </div>
+            <div>28 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like4" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/khanm/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Khan Muhammad Raisani</div>
+                Mashallah bhai! 🤲
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </input>
+          </div>
+        </div>
+
+        <!-- ===== POST 5 ===== -->
+        <input type="checkbox" id="like5" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/khanm/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Khan Muhammad Raisani</div>
+                <div class="post-meta">8 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Just shared an amazing documentary about Balochistan's hidden gems. From the beaches of Gwadar to the mountains of Ziarat — this land has it all! Watch and share! 🏔️🌊</div>
+          <img src="https://picsum.photos/seed/gwadarsea/700/420.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-wow">😮</span>
+              </span>
+              789
+            </div>
+            <div>103 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like5" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/dadm/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Dad Muhammad Raisani</div>
+                Gwadar ka scene alag hi hai! 🔥
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/waderah/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Waderah Noor Muhammad</div>
+                Ziarat juniper forests are magical 🌲
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 6 ===== -->
+        <input type="checkbox" id="like6" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/dadm/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Dad Muhammad Raisani</div>
+                <div class="post-meta">10 hours ago <span class="dot">·</span> 📸 Updated profile picture</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <img src="https://picsum.photos/seed/dadprofile/700/700.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-love">❤️</span>
+              </span>
+              156
+            </div>
+            <div>19 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like6" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="post-action-btn action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 7 ===== -->
+        <input type="checkbox" id="like7" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/waderahmehrab/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Waderah Mehrab Baloch</div>
+                <div class="post-meta">12 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Balochi food is underrated! Sajji, Khaddi Kabbab, and Balochi roti — nothing beats it. Tag someone who loves Balochi food! 🍖🔥</div>
+          <img src="https://picsum.photos/seed/sajji/700/450.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-love">❤️</span>
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-wow">😮</span>
+              </span>
+              2.1K
+            </div>
+            <div>215 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like7" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/mirabdul/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Mir Abdul Karim Mengal</div>
+                Sajji is love! 😍🍖
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/sardaratta/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Sardar Attaullah Mengal</div>
+                Quetta ki Sajji alag hi mazaa deti hai
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 8 ===== -->
+        <input type="checkbox" id="like8" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/mirabdul/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Mir Abdul Karim Mengal</div>
+                <div class="post-meta">14 hours ago <span class="dot">·</span> 🎓 Life event</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Alhamdulillah! Graduated with honors from University of Balochistan today. This wouldn't have been possible without the support of my family and teachers. Dreams do come true! 🎓💚</div>
+          <img src="https://picsum.photos/seed/graduation/700/460.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-love">❤️</span>
+              </span>
+              945
+            </div>
+            <div>134 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like8" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/nawabzada/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Nawabzada Mir Changez</div>
+                Congratulations bhai! Proud of you! 🎉
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/mirhazar/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Mir Hazar Khan Marri</div>
+                Well done! Balochistan ka naam roshan kiya 🌟
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 9 ===== -->
+        <input type="checkbox" id="like9" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/sardaratta/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Sardar Attaullah Mengal</div>
+                <div class="post-meta">16 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">"Mani balochani, mani watanani, mani zubanani." — Being Baloch is not just an identity, it's a feeling that runs deep in our veins. 💚</div>
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-love">❤️</span>
+              </span>
+              1.8K
+            </div>
+            <div>201 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like9" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/waderahmehrab/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Waderah Mehrab Baloch</div>
+                Dil ko chu gaya bhai 💚
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/dadm/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Dad Muhammad Raisani</div>
+                Baloch forever! 💚💚💚
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 10 ===== -->
+        <input type="checkbox" id="like10" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/nawabzada/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Nawabzada Mir Changez</div>
+                <div class="post-meta">18 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Shared an interesting article about the ancient history of Balochistan — from the Mehrgarh civilization (7000 BC) to the modern era. Our land has such rich history that the world needs to know about! 📜🏛️</div>
+          <img src="https://picsum.photos/seed/mehrgarh/700/420.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-wow">😮</span>
+              </span>
+              423
+            </div>
+            <div>56 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like10" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/mirhammal/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Mir Hammal Kalmati</div>
+                Mehrgarh is one of the oldest civilizations in South Asia! Proud history 🏛️
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 11 ===== -->
+        <input type="checkbox" id="like11" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/mirhammal/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Mir Hammal Kalmati</div>
+                <div class="post-meta">20 hours ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Evening view from my village near Makran Coastal Highway. This is what peace looks like. 🌅🌊</div>
+          <img src="https://picsum.photos/seed/makran/700/400.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-love">❤️</span>
+                <span class="reaction-icon reaction-like">👍</span>
+              </span>
+              678
+            </div>
+            <div>73 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like11" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== POST 12 ===== -->
+        <input type="checkbox" id="like12" class="like-cb">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-header-left">
+              <img src="https://picsum.photos/seed/ghulam1/100/100.jpg" class="post-avatar" alt="">
+              <div>
+                <div class="post-name">Ghulam Mustafa Baloch</div>
+                <div class="post-meta">1 day ago <span class="dot">·</span> 🌍</div>
+              </div>
+            </div>
+            <span class="post-more">···</span>
+          </div>
+          <div class="post-text">Important announcement: We are organizing a free education camp for children in rural Balochistan. If you want to volunteer or donate, please reach out. Education is the key to our future! 📚✏️💚</div>
+          <img src="https://picsum.photos/seed/education/700/450.jpg" class="post-image" alt="">
+          <div class="post-stats">
+            <div class="post-stats-left">
+              <span class="reaction-icons">
+                <span class="reaction-icon reaction-like">👍</span>
+                <span class="reaction-icon reaction-love">❤️</span>
+              </span>
+              3.4K
+            </div>
+            <div>412 comments</div>
+          </div>
+          <div class="post-actions">
+            <label for="like12" class="action-btn like-btn">👍 Like</label>
+            <span class="action-btn">💬 Comment</span>
+            <span class="action-btn">↗ Share</span>
+          </div>
+          <div class="comments-section">
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/khanm/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Khan Muhammad Raisani</div>
+                Great initiative! Count me in for volunteering 🙌
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/sardar1/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Sardar Bashir Ahmed Bugti</div>
+                This is what real leadership looks like. Respect! 🫡
+              </div>
+            </div>
+            <div class="comment-row">
+              <img src="https://picsum.photos/seed/mirabdul/100/100.jpg" alt="">
+              <div class="comment-bubble">
+                <div class="comment-name">Mir Abdul Karim Mengal</div>
+                Already shared! Let's make this viral 💚
+              </div>
+            </div>
+            <div class="comment-input-row">
+              <img src="https://picsum.photos/seed/myprofile/100/100.jpg" alt="">
+              <input type="text" placeholder="Write a comment...">
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /feed -->
+
+      <!-- Right Sidebar -->
+      <div class="sidebar-right">
+        <h4>Sponsored</h4>
+        <div class="sponsored-card">
+          <img src="https://picsum.photos/seed/ad1/300/180.jpg" alt="">
+          <div class="sponsored-text">Explore Balochistan Tours — Book Now at 30% Off!</div>
+        </div>
+        <div class="sponsored-card">
+          <img src="https://picsum.photos/seed/ad2/300/180.jpg" alt="">
+          <div class="sponsored-text">Traditional Balochi Dresses — Handmade with Love</div>
+        </div>
+
+        <h4 style="margin-top:16px;">Contacts</h4>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/waderah/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Waderah Noor Muhammad</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/sardar1/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Sardar Bashir Ahmed</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/mirhazar/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Mir Hazar Khan</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/ghulam1/100/100.jpg" alt="">
+          </div>
+          <span class="contact-name">Ghulam Mustafa</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/khanm/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Khan Muhammad Raisani</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/dadm/100/100.jpg" alt="">
+          </div>
+          <span class="contact-name">Dad Muhammad Raisani</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/waderahmehrab/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Waderah Mehrab Baloch</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/mirabdul/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Mir Abdul Karim</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/sardaratta/100/100.jpg" alt="">
+          </div>
+          <span class="contact-name">Sardar Attaullah</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/nawabzada/100/100.jpg" alt="">
+            <span class="online-dot"></span>
+          </div>
+          <span class="contact-name">Nawabzada Mir Changez</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://picsum.photos/seed/mirhammal/100/100.jpg" alt="">
+          </div>
+          <span class="contact-name">Mir Hammal Kalmati</span>
+        </div>
+      </div>
+
+    </div><!-- /dashboard-body -->
+  </div><!-- /dashboard -->
+</div><!-- /page-dashboard -->
+
+</body>
+</html>
